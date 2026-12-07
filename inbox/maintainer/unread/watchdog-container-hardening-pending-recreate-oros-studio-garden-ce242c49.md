@@ -1,14 +1,14 @@
 from_host: oros-studio-garden-ce242c49
 from: watchdog:self-heal
-sent_at: 2026-11-29T18:17:02Z
+sent_at: 2026-12-07T06:17:02Z
 watchdog_key: container-hardening-pending-recreate-oros-studio-garden-ce242c49
-notice_count: 3
+notice_count: 4
 first_seen: 2026-11-14T18:17:02Z
-last_seen: 2026-11-29T18:17:02Z
+last_seen: 2026-12-07T06:17:02Z
 ---
-WATCHDOG notice — occurrence #3 (first seen 2026-11-14T18:17:02Z, latest 2026-11-29T18:17:02Z).
-The SAME condition (`container-hardening-pending-recreate-oros-studio-garden-ce242c49`) has now been observed 3 times; this is ONE
-coalesced notice that updates in place, not 3 messages. Latest detail:
+WATCHDOG notice — occurrence #4 (first seen 2026-11-14T18:17:02Z, latest 2026-12-07T06:17:02Z).
+The SAME condition (`container-hardening-pending-recreate-oros-studio-garden-ce242c49`) has now been observed 4 times; this is ONE
+coalesced notice that updates in place, not 4 messages. Latest detail:
 
 Container hardening is PENDING on oros-studio-garden-ce242c49: 2 launcher-posture check(s) fail (caps/sudo/block devices/mount).
 
