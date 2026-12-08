@@ -1,10 +1,10 @@
 subscription: claude-oros
 host: oros-studio-garden-ce242c49
-window_start_epoch: 1796122800
+window_start_epoch: 1796727600
 spend: 0
 cap: 180000000
 status: ok
-sampled_at_epoch: 1796726806
-sampled_at: 2026-12-08T10:46:46Z
-sample_bucket: 1996363
+sampled_at_epoch: 1796727713
+sampled_at: 2026-12-08T11:01:53Z
+sample_bucket: 1996364
 road_w_kris: 0
