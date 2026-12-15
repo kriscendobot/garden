@@ -1,14 +1,13 @@
 from_host: oros-studio-garden-ce242c49
 from: watchdog:journal-contention-watch
-sent_at: 2026-12-14T22:41:40Z
+sent_at: 2026-12-15T00:42:00Z
 watchdog_key: journal-lock-contention-_Users_dom_garden__garden_state_gardener_scaler_journal
-notice_count: 37
+notice_count: 38
 first_seen: 2026-11-13T01:21:58Z
-last_seen: 2026-12-14T22:41:40Z
-recovered: true
+last_seen: 2026-12-15T00:42:00Z
 ---
-RECOVERED — the watchdog condition `journal-lock-contention-_Users_dom_garden__garden_state_gardener_scaler_journal` has CLEARED (first seen 2026-11-13T01:21:58Z, cleared 2026-12-14T22:41:40Z).
-It was observed 37 time(s) while open. Nothing further is required;
-this notice closes the loop so the end of the condition is on the record.
+WATCHDOG notice — occurrence #38 (first seen 2026-11-13T01:21:58Z, latest 2026-12-15T00:42:00Z).
+The SAME condition (`journal-lock-contention-_Users_dom_garden__garden_state_gardener_scaler_journal`) has now been observed 38 times; this is ONE
+coalesced notice that updates in place, not 38 messages. Latest detail:
 
-Journal contention condition `journal-lock-contention-_Users_dom_garden__garden_state_gardener_scaler_journal` cleared on oros-studio-garden-ce242c49.
+Journal lock contention on oros-studio-garden-ce242c49 for /Users/dom/garden/.garden-state/gardener-scaler/journal: p95=0.020605s, giveups=1, steals=0 (max 3/window), wait floor=60s.
