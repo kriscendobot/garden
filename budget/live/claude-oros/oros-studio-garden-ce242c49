@@ -4,7 +4,7 @@ window_start_epoch: 1797332400
 spend: 0
 cap: 180000000
 status: ok
-sampled_at_epoch: 1797466632
-sampled_at: 2026-12-17T00:17:12Z
-sample_bucket: 1997185
+sampled_at_epoch: 1797467535
+sampled_at: 2026-12-17T00:32:15Z
+sample_bucket: 1997186
 road_w_kris: 0
